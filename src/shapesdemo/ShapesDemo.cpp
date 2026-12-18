@@ -60,7 +60,7 @@ ShapesDemo::ShapesDemo(
     , m_mutex()
     , m_type(new ShapeTypePubSubType())
 #ifdef ENABLE_ROS_COMPONENTS
-    , m_ros_type(new shapes_demo_typesupport::idl::KeylessShapeTypePubSubType())
+    , m_ros_type(new shapes_demo_typesupport::msg::KeylessShapeTypePubSubType())
 #endif // ifdef ENABLE_ROS_COMPONENTS
 {
     srand (time(nullptr));
